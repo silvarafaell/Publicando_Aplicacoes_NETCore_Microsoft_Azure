@@ -1,0 +1,1 @@
+# Publicando_Aplicacoes_NETCore_Microsoft_Azure
