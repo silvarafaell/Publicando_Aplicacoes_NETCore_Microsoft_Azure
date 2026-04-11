@@ -27,3 +27,25 @@ Curso Publicando aplicações ASP.NET Core no Microsoft Azure no nextwave(LuisDE
    - Suporte a Contêinerização
    - Integração com Visual Studio e Visual Studio Code
    - Suporte a uso de templates como wordpress, joomia, dentro outros, através do Azure Marketplace
+
+### Escolhendo o Azure App Service Plan
+ - Define um conjunto de recursos para a execução de um ou mais aplicações
+ - Análogo a um cluster
+ - várias camadas/pricing tiers
+ - Vários WebApps em um App Service Plan
+ - Recursos
+   - Sistema Operacional
+   - Memoria Ram
+   - Numero de instancias de VM
+   - ACU
+   - Escalabilidade
+   - Deployment Slots
+   - Região
+ - Categorias
+   - Shared
+     - Free
+     - Shared
+   - Dedicated
+     - Basic
+     - Standard
+     - Premium, PremiumV2, and PremiumV3
